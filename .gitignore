@@ -1,0 +1,16 @@
+.backup/
+.vscode/
+env/
+.venv/
+.env
+configs/.env
+.coverage
+__pycache__/
+.idea/
+*.pyc
+test.py
+test_db.py
+logs/
+file
+id_telegram.txt
+.db
