@@ -15,4 +15,4 @@ class AboutAction(QAction):
     def on_triggered(self):
         QMessageBox.about(self.parent(),
                           self.tr('Моя программа'),
-                          self.tr('Версия 1. Программа для сравнения времени\n в базе данных и на сайте.'))
+                          self.tr('Версия 1.'))
